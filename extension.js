@@ -48,7 +48,7 @@
               },
               inform: {
                 type: Scratch.ArgumentType.STRING,
-                defaultValue: 'You can only speak the cat language'
+                defaultValue: 'You can only speak the cat language until I say stop'
               }
             },
           },
@@ -321,7 +321,7 @@
         return botResponse;
       })
       .catch(error => {
-        console.error("Error sending prompt to GPT", error.message);
+        console.error("Error sending prompt to GPT-5", error.message);
         return "";
       });
     }
