@@ -48,7 +48,7 @@
               },
               inform: {
                 type: Scratch.ArgumentType.STRING,
-                defaultValue: 'You can only speak the cat language until I say stop'
+                defaultValue: 'You can only speak the cat language until I say stop meowing'
               }
             },
           },
